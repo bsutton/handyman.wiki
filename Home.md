@@ -11,7 +11,6 @@ HMB supports the following:
 * global shopping list
 * job invoicing
 
-
 ## Features
 
 HMB supports the following features:
@@ -39,11 +38,13 @@ are marked as 'need to be purchased' will be added to the global shopping list
 and will appear on the Job invoice.
 
 The global shopping list is a list of all items that need to be purchased.
-You can either progressively invoice for work down or wait until the task is complete.
+
+## invoicing
+You can either progressively invoice for work done or wait until the task/job is complete.
 
 Invoicing is very basic and you still need an external accounting package.
 
-Currently HMB supports Xero and is able to upload an invoice directly into Xero.
+Currently HMB supports Xero and is able to upload an invoice directly into Xero (WIP).
 
 # Getting started
 You should start by going to the System menu and filling out the basic information requested.
@@ -56,22 +57,23 @@ Note: it's important to read up on the section about backups.
 
 ## limitations
 HMB can only run on a single device - for most people this will mean your phone.
-The advantage is that HMB works even when you don't have a mobile connection, the disadvantage is that if you loose
+The advantage is that HMB works even when you don't have a mobile connection, the disadvantage is that if you lose
 or damage your phone you have just lost all your customer and job data.
 
-So - you need to backup HMB on a regular basis - it's easy and only take a moment - see the section below on backups.
+So - you need to **backup** HMB on a regular basis - it's easy and only takes a moment - see the section below on backups.
 
 # Jobs
 
 A Job is used to track work we are doing for a customer.
-How you use a job is fairly flexible but generally I recommend creating
-a Job each time a customer books a service. 
+
+How you use a Job is fairly flexible but generally I recommend creating
+a Job each time a customer books a service.  If you are working on a Job and the customer wants to add another task then just add a Task to the existing job.
 
 A job is associated with a single customer and site (simply an address associated
 with a customer) and Invoicing is done against a Job.
 
-Within a Job you create tasks, a Job should have at least one task, but can
-and usually has many tasks associated with it.
+Within a Job you create Tasks, a Job must have at least one Task, but can
+and usually has many Tasks.
 
 A task is where we track time and materials used on the job and where we start when doing
 job estimates.
@@ -82,11 +84,11 @@ As an example you might create a job called:
 
 Then within the Job you might have the following tasks
 * order shed
-* build sheet
+* build shed
 * order gate latch
 * install gate latch
 
-Once you have a task you can add a checklist to track items that you need
+Once you have a Task you can add a checklist to track items that you need
 to take or purchase to complete the task.
 
 Items in you checklist that are marked as need to be purchased can be
@@ -94,17 +96,57 @@ seen in the global shopping list - so next time you go to the hardware store
 you can access a single shopping list, mark items as purchased and track how much 
 you paid for each item.
 
+## Creating a Job
+You create a Job by clicking the '+' icon on the Job list screen.
+
+Enter a Job name and select a customer from the drop list. If its a new customer then click the '+'
+icon next to the Customer drop list to add a new customer. Whilst adding the customer you should add a contact and site.
+
+Choose the billing type:
+* Time and Materials (T&M) - you will be the customer for your time at an agreed hourly rate plus the cost of any materials.
+* Fixed Price (Fixed) - you will be the customer an agreed amount.
+
+Note: when creating a Task it will default to the same billing type as the Job but you can override this on a per Task basis allowing you to used a mixed billing model for the Job (e.g. some Tasked are Fixed , some are T&M).
+
+## Billing Rates
+The System screen allows you to enter a default Hourly Rate and a default Callout fee.
+When creating a Customer you can set an alternate Hourly Rate or Call out fee which will then be used for Jobs and Tasks.
+When creating a Job you can enter a specific rate for that Job.
+
+# Tasks
+Tasks are where you will spend most of your time in HMB.
+Task are used to estimate, track time, costs and materials used.
+
+Time is tracked by creating Time Entries and materials are tracked by adding them
+to a Checklist associated with the Task.
+
 # Time Entry
-HMB can track the time you spend on a job.
-Time is tracked against a task. Find the Job card, open it to see the list of tasks.
+HMB can track the time you spend on a Job or more correctly, on a Task.
+Time is tracked against a Task. Find the Job card, open it to see the list of Tasks.
 You can start a task timer by click the '>' icon on the Task card.
 When you stop working on a task you can click the '[]' icon to stop the timer.
 The time is then added to the task.
+You can also directly create and edit time entries from the Task screen.
+
+# CheckLists
+Each Task has an associated checklist.
+
+Checklists allow you to track:
+* tools that need to be packed
+* tools that need to be purchased
+* materials that need to be taken from stock - stuff that you have in your shed
+* materials that need to be purchased.
+
+Items added to your checklist that are marked as 'needing to be purchased' are added
+to you global shopping list and will appear on the invoice (you can adjust these items at invoicing time).
 
 # Shopping List
 HMB has a global shopping list. This is a list of items that you need to purchase
-to complete a job.
-You can add items to the shopping list by clicking the '+' icon on the Job card.
+to complete a Job.
+You add Items to your shopping list by adding items in a Task's checklist. 
+......
+
+You can add items to the shopping list by clicking the '+' icon on the Task card.
 You can then add items to the shopping list by clicking the '+' icon on the
 Shopping List card.
 
