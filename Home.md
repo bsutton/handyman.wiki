@@ -111,22 +111,26 @@ Note: when creating a Task it will default to the same billing type as the Job b
 ## Billing Rates
 The System screen allows you to enter a default Hourly Rate and a default Callout fee.
 When creating a Customer you can set an alternate Hourly Rate or Call out fee which will then be used for Jobs and Tasks.
-When creating a Job you can enter a specific rate for that Job.
+When creating a Job you can enter a specific rate for that Job otherwise it will default to the customer rate or if none the system rate.
 
 # Tasks
 Tasks are where you will spend most of your time in HMB.
-Task are used to estimate, track time, costs and materials used.
+Task are used to estimate, track time, costs and materials.
 
 Time is tracked by creating Time Entries and materials are tracked by adding them
 to a Checklist associated with the Task.
 
 # Time Entry
 HMB can track the time you spend on a Job or more correctly, on a Task.
+
 Time is tracked against a Task. Find the Job card, open it to see the list of Tasks.
 You can start a task timer by click the '>' icon on the Task card.
 When you stop working on a task you can click the '[]' icon to stop the timer.
 The time is then added to the task.
 You can also directly create and edit time entries from the Task screen.
+
+If you start a task when you already have one running HMB will prompt you to end the current task.
+You can only track time against a single Task at a time.
 
 # CheckLists
 Each Task has an associated checklist.
@@ -143,12 +147,9 @@ to you global shopping list and will appear on the invoice (you can adjust these
 # Shopping List
 HMB has a global shopping list. This is a list of items that you need to purchase
 to complete a Job.
-You add Items to your shopping list by adding items in a Task's checklist. 
-......
+You add Items to your shopping list by adding items in a Task's checklist and marking them saa 
 
 You can add items to the shopping list by clicking the '+' icon on the Task card.
-You can then add items to the shopping list by clicking the '+' icon on the
-Shopping List card.
 
 # Hardware Store
 HMB has a hardware store. This is a list of items that you can purchase.
