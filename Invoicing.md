@@ -1,6 +1,24 @@
 HBM allows you to Invoice your Jobs either at the end of a job or as the Job progresses.
 
+HMB has two invoicing levels.
+
+## Simple Invoice
+This is the standard invoicing model within HMB.
+When you generate an invoice it is held in the HMB system and you can email an PDF copy of the invoice to your customer.
+HMB doesn't track your invoice and you would normally need to manually enter the invoice details into your account package.
+
+## Integrated Invoicing.
+HMB generates an Invoice as per 'Simple Invoicing' but is able to automatically send the invoice to your Accounting package.
+Once HMB has generated an Invoice you can edit the Invoice in your accounting package before sending it your customer.
+
+The following Invoicing packages are supported:
+* Xero
+
 NOTE: this is a work in progress.
+
+# Generating an Invoice
+You generate an invoice by clicking the 'Invoices' button from the Job card and the clicking 'Create Invoice'.
+
 
 # Billing Model
 HMB supports both Fixed Price and Time and Materials billing.
@@ -11,6 +29,8 @@ HMB supports both Fixed Price and Time and Materials billing.
 When creating a Job you choose the Billing Model.
 
 When creating Tasks within a Job they inherit the Job's billing model however you can alter the billing model on a per Task basis.
+
+Regardless of the Billing Model the charge calculations are derived from the Tasks that make up a Job.
 
 # Configure Billing
 The System screen allows you to set default Hourly rates and Callout rates for Jobs billed as T&M.
@@ -26,23 +46,15 @@ Work done and materials marked as completed will be added to the invoice.
 
 Before the invoice is generated you have the opportunity to edit what tasks and materials are included.
 
-When you generate a 'final' invoice all non-invoices time and materials are included.
-
-
+When you generate a 'final' invoice all non-invoices time and materials are included. Additionally all Tasks for the associated
+Job are marked as complete and billed along with any checklist items.
+ 
 
 # Fixed Price
+The Fixed Price Billing Model allows you to bill progress payments to your customer.
+At any point, you can create an Invoice for the job and enter a amount or a % of the quoted amount to generate an invoice.
 
-invoice line group
+The system will not let you bill above 100% of the quoted price.
 
-Add each invoice line to a group so we can display materials in a group associated with a task.
-
-We want to order everything associated with a task under that task
- - can we control this in xero - probably just by controling the order we insert the invoice lines.
-
-We need to check if we have any incomplete materials - those that are marked as a purchase need to have a $ value attributed.
-
-
-
-Where do we place the fixed price cost
- - I think on the task as this lets us build up the price rather than having to calculate it.
+When you generate the final invoice all tasks and task checklist items are marked as complete.
 
