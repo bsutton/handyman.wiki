@@ -17,11 +17,14 @@ HBM use the sql3lite database with everything stored locally, the upside is that
 
 # Building HMB
 
-Start by forking the HBM repository in GitHub, then clone the repo to your local PC.
+To build HMB:
 * Install [Flutter](https://docs.flutter.dev/get-started/install?gad_source=1&gclid=CjwKCAjwm_SzBhAsEiwAXE2CvwSATHiKAQJASnR5BDXNZJZUeaiIxbiQUyUg9wM-X8BPK1OmppSPuhoCzF4QAvD_BwE&gclsrc=aw.ds)
 * Install VS-Code (or an alternate IDE that supports Flutter).
+* forking the HBM repository on GitHub
+* clone the HMB repo to your local PC
 * check the hmb/tool directory for a platform specific setup script and if present run it.
 
+You should now be ready to make changes to HMB.
 
 
 ## Tools
@@ -47,6 +50,19 @@ The database upgrade will be applied next time you start HMB.
 When we deploy a new version of HMB, starting HMB will upgrade the users version of their database. Depending on how long
 since the last update HMB, this may require multiple upgrade scripts to be applied which will be run in numerical order.
 
+
+# Deploying
+Deployment is still a little under baked.
+
+## Android
+You can install HMB to your Android phone by first placing it into [Developer Mode](https://developer.android.com/studio/debug/dev-options)
+Note: when in developer mode your google Wallet and other security apps may not function.
+
+Plug your Android into you PC and respond yes when Android asked to grant permissions.
+
+To build an install the apk to your Android phone run:
+
+`hbm/tool/build.dart`
 
 
 
