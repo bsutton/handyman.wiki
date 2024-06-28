@@ -65,6 +65,8 @@ So - you need to **backup** HMB on a regular basis - it's easy and only takes a 
 # Jobs
 
 A Job is used to track work we are doing for a customer.
+![image](https://github.com/bsutton/handyman/assets/900408/4e920a47-d1dd-4c98-b2f6-b6311dad7302)
+
 
 How you use a Job is fairly flexible but generally I recommend creating
 a Job each time a customer books a service.  If you are working on a Job and the customer wants to add another task then just add a Task to the existing job.
@@ -120,6 +122,9 @@ Task are used to estimate, track time, costs and materials.
 Time is tracked by creating Time Entries and materials are tracked by adding them
 to a Checklist associated with the Task.
 
+![image](https://github.com/bsutton/handyman/assets/900408/e221738a-75ce-41dc-8439-91d598c41502)
+
+
 # Time Entry
 HMB can track the time you spend on a Job or more correctly, on a Task.
 
@@ -128,6 +133,9 @@ You can start a task timer by click the '>' icon on the Task card.
 When you stop working on a task you can click the '[]' icon to stop the timer.
 The time is then added to the task.
 You can also directly create and edit time entries from the Task screen.
+
+![image](https://github.com/bsutton/handyman/assets/900408/beffccac-4b26-4f33-8e7b-a18e53bf34b1)
+
 
 If you start a task when you already have one running HMB will prompt you to end the current task.
 You can only track time against a single Task at a time.
@@ -143,6 +151,8 @@ Checklists allow you to track:
 
 Items added to your checklist that are marked as 'needing to be purchased' are added
 to you global shopping list and will appear on the invoice (you can adjust these items at invoicing time).
+![image](https://github.com/bsutton/handyman/assets/900408/27c312b3-d767-4c16-9f00-15573b5b51af)
+
 
 # Shopping List
 HMB has a global shopping list. This is a list of items that you need to purchase
@@ -150,6 +160,9 @@ to complete a Job.
 You add Items to your shopping list by adding items in a Task's checklist and marking them as 'Materials - buy' or 'Tools - buy'.
 
 You can add items to the shopping list by clicking the '+' icon on the Task card.
+
+![image](https://github.com/bsutton/handyman/assets/900408/587f1608-560e-4077-b3a8-edcfd4c9dd1c)
+
 
 
 
