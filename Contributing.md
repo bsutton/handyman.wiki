@@ -64,6 +64,62 @@ To build an install the apk to your Android phone run:
 
 `hbm/tool/build.dart`
 
+## Linux
+Provided you ran the `hmb/tool/linux_setup.dart` script when setting you development environment there should be nothing left to do.
+
+You can launch the app from your dev environment or by running `flutter run` from the `hmb` directory.
+
+If you are using vs-code here is a sample `.vscode/launch.json` script.
+
+```json
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "handyman-chrome",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "-d",
+                "chrome",
+                "--web-port",
+                "8000"
+            ],
+        },
+        {
+            "name": "handyman-linux",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "-d",
+                "linux"
+            ],
+        },
+        {
+            "name": "handyman-selected-device",
+            "request": "launch",
+            "type": "dart",
+          
+        },
+        {
+            "name": "handyman (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "handyman (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
+```
+
 
 
 
