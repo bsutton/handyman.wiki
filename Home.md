@@ -147,19 +147,10 @@ to you global shopping list and will appear on the invoice (you can adjust these
 # Shopping List
 HMB has a global shopping list. This is a list of items that you need to purchase
 to complete a Job.
-You add Items to your shopping list by adding items in a Task's checklist and marking them saa 
+You add Items to your shopping list by adding items in a Task's checklist and marking them as 'Materials - buy' or 'Tools - buy'.
 
 You can add items to the shopping list by clicking the '+' icon on the Task card.
 
-# Hardware Store
-HMB has a hardware store. This is a list of items that you can purchase.
-You can add items to the hardware store by clicking the '+' icon on the Job card.
-You can then add items to the hardware store by clicking the '+' icon on the
-Hardware Store card.
 
-# Hardware Inventory
-HMB has a hardware inventory. This is a list of items that you have purchased.
-You can add items to the hardware inventory by clicking the '+' icon on the Job card.
-You can then add items to the hardware inventory by clicking the '+' icon on the
-Hardware Inventory card.
+
 
