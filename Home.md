@@ -47,18 +47,22 @@ Invoicing is very basic and you still need an external accounting package.
 Currently HMB supports Xero and is able to upload an invoice directly into Xero (WIP).
 
 # Getting started
-You should start by going to the System menu and filling out the basic information requested.
+When you first launch HMB the 'Setup Wizard' will automatically launch.
 
-If you are uncertain about any field just leave it blank for now.
+If you are uncertain about any field just leave it blank for now but fill in as much business information as you can.
 
+You can re-run the Setup Wizard at any time from the System | Setup Wizard menu, or you can edit individual elements by accessing the various pages under the System menu such as 'Business', 'Billing' etc.
+
+## Jobs
 HMB is Job centric and creating your first Job is the the right place to start.
 
 Note: it's important to read up on the section about backups.
 
+
 ## limitations
 HMB can only run on a single device - for most people this will mean your phone.
 The advantage is that HMB works even when you don't have a mobile connection, the disadvantage is that if you lose
-or damage your phone you have just lost all your customer and job data.
+or damage your phone you have just lost all your customer and job data and there is no way to share your HMB data with another team member.
 
 So - you need to **backup** HMB on a regular basis - it's easy and only takes a moment - see the section below on backups.
 
@@ -101,19 +105,19 @@ you paid for each item.
 ## Creating a Job
 You create a Job by clicking the '+' icon on the Job list screen.
 
-Enter a Job name and select a customer from the drop list. If its a new customer then click the '+'
+Enter a Job name and select a customer from the drop list. If it's a new customer then click the '+'
 icon next to the Customer drop list to add a new customer. Whilst adding the customer you should add a contact and site.
 
-Choose the billing type:
-* Time and Materials (T&M) - you will be the customer for your time at an agreed hourly rate plus the cost of any materials.
+Choose the billing type: (THIS IS NOT YET IMPLEMENTED)
+* Time and Materials (T&M) - you will bill the customer for your time at an agreed hourly rate plus the cost of any materials.
 * Fixed Price (Fixed) - you will be the customer an agreed amount.
 
-Note: when creating a Task it will default to the same billing type as the Job but you can override this on a per Task basis allowing you to used a mixed billing model for the Job (e.g. some Tasked are Fixed , some are T&M).
+Note: when creating a Task it will default to the same billing type as the Job but you can override this on a per Task basis allowing you to used a mixed billing model for the Job (e.g. some Tasks are Fixed , some are T&M).
 
 ## Billing Rates
 The System screen allows you to enter a default Hourly Rate and a default Callout fee.
-When creating a Customer you can set an alternate Hourly Rate or Call out fee which will then be used for Jobs and Tasks.
-When creating a Job you can enter a specific rate for that Job otherwise it will default to the customer rate or if none the system rate.
+When creating a Customer you can set an alternate Hourly Rate or Call out fee which will then be used for Jobs and Tasks associated with that Customer.
+When creating a Job you can enter a specific rate for that Job, otherwise it will default to the customer rate or if none, the system rate.
 
 # Tasks
 Tasks are where you will spend most of your time in HMB.
@@ -132,13 +136,15 @@ Time is tracked against a Task. Find the Job card, open it to see the list of Ta
 You can start a task timer by click the '>' icon on the Task card.
 When you stop working on a task you can click the '[]' icon to stop the timer.
 The time is then added to the task.
-You can also directly create and edit time entries from the Task screen.
+You can also directly create and edit time entries from the Task screen - I use this more for correcting time entries rather than creating them.
 
 ![image](https://github.com/bsutton/handyman/assets/900408/beffccac-4b26-4f33-8e7b-a18e53bf34b1)
 
 
 If you start a task when you already have one running HMB will prompt you to end the current task.
 You can only track time against a single Task at a time.
+
+If you have an active Task timer then it will appear on the top of the HMB main page. You can stop the task time directly from the main page.
 
 # CheckLists
 Each Task has an associated checklist.
